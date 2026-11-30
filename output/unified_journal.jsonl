@@ -2183,3 +2183,4 @@
 {"mid": "M37000026071", "title": "Sengestel Med Hovedgærde Gammelt Træ 80 X 200 Cm", "action": "SKIP", "n_skus": 1, "at": "2026-11-29T03:54:56.855324+00:00"}
 {"mid": "M37000026071", "title": "Sengestel Med Hovedgærde Grå Sonoma 80 X 200 Cm Konstrueret Træ", "action": "SKIP", "n_skus": 1, "at": "2026-11-29T03:54:57.105812+00:00"}
 {"mid": "M37000026071", "title": "Sengestel Med Hovedgærde Artisan-eg 80 X 200 Cm Konstrueret Træ", "action": "SKIP", "n_skus": 1, "at": "2026-11-29T03:54:57.350870+00:00"}
+{"mid": "M30490371", "title": "2-i-1-dyne Med Pude 350+200 Gsm Mikrofiber Hvid", "action": "MERGE", "ok": false, "errs": [{"field": ["input", "variants", "5"], "message": "The variant '40 X 60 cm' already exists.", "code": "INVALID_VARIANT"}, {"field": ["input", "variants", "6"], "message": "The variant '50 X 50 cm' already exists.", "code": "INVALID_VARIANT"}], "at": "2026-11-30T03:40:50.418243+00:00"}
