@@ -2226,3 +2226,80 @@
 {"mid": "M30490371", "title": "2-i-1-dyne Med Pude 350+200 Gsm Mikrofiber Hvid", "action": "MERGE", "ok": false, "errs": [{"field": ["input", "variants", "5"], "message": "The variant '40 X 60 cm' already exists.", "code": "INVALID_VARIANT"}, {"field": ["input", "variants", "6"], "message": "The variant '50 X 50 cm' already exists.", "code": "INVALID_VARIANT"}], "at": "2026-12-05T12:30:20.302606+00:00"}
 {"mid": "M30499321", "title": "Hjørnesengramme Med Madras 2 Stk. Fløjl", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/16076547686749", "handle": "hjoernesengramme-med-madras-med-hovedgaerde-2-dele-floejl", "n_skus": 16, "dropped": 0, "at": "2026-12-05T12:30:29.003790+00:00"}
 {"mid": "M37000001651", "title": "Box Spring Seng Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15666021171549", "handle": "box-spring-seng-stof-3", "n_skus": 73, "dropped": 0, "at": "2026-12-05T12:30:59.253697+00:00"}
+{"mid": "M298619", "title": "TV Cabinet SCHAGEN Grå 120x39x58 Cm", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:32.598054+00:00"}
+{"mid": "M3000242", "title": "Spisebordsstole 2 Stk. Kunstlæder Brun", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:33.028194+00:00"}
+{"mid": "M3000243", "title": "Spisebordsstole Bøjet Træ Og Kunstlæder", "action": "SKIP", "n_skus": 4, "at": "2026-12-06T12:22:34.066057+00:00"}
+{"mid": "M3001949", "title": "Sandfilterpumpe Med Timer 450 W 25 L", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:34.545176+00:00"}
+{"mid": "M3002107", "title": "Drejelig Kontorstol Kunstlæder Brun", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:34.827839+00:00"}
+{"mid": "M3002150", "title": "Drejelige Spisebordsstole Kunstlæder", "action": "SKIP", "n_skus": 2, "at": "2026-12-06T12:22:35.362065+00:00"}
+{"mid": "M3006916", "title": "TV-skabssæt 5 Dele Konstrueret Træ", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15256210997597", "handle": "tv-skabssaet-5-dele-konstrueret-trae-betongra", "n_skus": 11, "dropped": 5, "at": "2026-12-06T12:22:46.769738+00:00"}
+{"mid": "M3006916", "title": "5-delt TV-skabssæt Vægmonteret", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15256442962269", "handle": "5-delt-tv-skabssaet-vaegmonteret", "n_skus": 4, "dropped": 2, "at": "2026-12-06T12:22:51.925291+00:00"}
+{"mid": "M3007204", "title": "Markise Pulverlakeret Aluminium", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:52.280374+00:00"}
+{"mid": "M3008420", "title": "Gyngesofa Til Haven 125 Cm Stål Og Plast Sort", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:52.930778+00:00"}
+{"mid": "M3013141", "title": "Adirondack-stole 2 Stk. Massivt Akacietræ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:54.140456+00:00"}
+{"mid": "M3014348", "title": "Markise Med Kappe 3,5 X 2,5 M Blå Og Hvid Stribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:54.976892+00:00"}
+{"mid": "M3014348", "title": "Markise Med Kappe 3,5 X 2,5 M Gul Og Hvidstribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:55.238201+00:00"}
+{"mid": "M3014351", "title": "Elektrisk Markise Med Vindsensor Og LED-kappe", "action": "SKIP", "n_skus": 3, "at": "2026-12-06T12:22:56.424404+00:00"}
+{"mid": "M30143531", "title": "Kappemarkise Med Solcelle-LED", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:56.712700+00:00"}
+{"mid": "M30143541", "title": "Elektrisk Markise Med Kappe 4 X 3 M Blå Og Hvid Stribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:22:56.982544+00:00"}
+{"mid": "M3016077", "title": "Sengegavl Med LED-lys Kunstlæder", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15251656343901", "handle": "sengegavl-med-led-lys-kunstlaeder-2", "n_skus": 56, "dropped": 0, "at": "2026-12-06T12:23:21.367104+00:00"}
+{"mid": "M3016087", "title": "Sengegavl Med LED-lys 83x16x78/88 Cm Stof Mørkeblå", "action": "CREATE", "ok": true, "product_id": "gid://shopify/Product/16745405808989", "handle": "sengegavl-med-led-lys-83x16x78-88-cm-stof-morkebla", "n_skus": 1, "dropped": 0, "at": "2026-12-06T12:23:24.639641+00:00"}
+{"mid": "M3016894", "title": "Dynebetræk Sæt 155 X 220 Cm + 80 X 80 Cm Bomuld White And Brown", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:23:25.282389+00:00"}
+{"mid": "M3016894", "title": "2 Stk. 200 X 200 Cm + 50 X 75 Cm Pink", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:23:25.535109+00:00"}
+{"mid": "M30172501", "title": "Box Spring Seng Med Madras Sort 100 X 200 Cm Stof", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:23:26.044519+00:00"}
+{"mid": "M30172511", "title": "Box Spring Seng Med Madras Sort 200 X 100 Cm Stof", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:23:26.332190+00:00"}
+{"mid": "M30172561", "title": "Box Spring Seng Med Hovedgærde Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15565120307549", "handle": "box-spring-seng-med-hovedgaerde-stof-3", "n_skus": 50, "dropped": 0, "at": "2026-12-06T12:23:45.951290+00:00"}
+{"mid": "M30172601", "title": "Box Spring Seng Med Pude Med Hovedgærde Sort 200 X 100 Cm Stof", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:23:46.295642+00:00"}
+{"mid": "M30172611", "title": "Box Spring Seng Med Madras Med Hovedgærde Stof", "action": "SKIP", "n_skus": 3, "at": "2026-12-06T12:23:47.112838+00:00"}
+{"mid": "M30172691", "title": "Box Spring Seng Med LED-lysstrimler Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15629742965085", "handle": "box-spring-seng-med-led-lysstrimler-stof-3", "n_skus": 48, "dropped": 0, "at": "2026-12-06T12:24:08.286777+00:00"}
+{"mid": "M30172771", "title": "LED Box Spring Bed Med Madras Sort 100 X 200 Cm Stof", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:08.801046+00:00"}
+{"mid": "M30172921", "title": "Box Spring Seng Med Madras Med Hovedgærde Stof", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:09.330314+00:00"}
+{"mid": "M3017852", "title": "Adirondack-gyngestol Massivt Akacietræ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:09.840125+00:00"}
+{"mid": "M3028560", "title": "Blomsterstativ 110x25x73 Cm Massivt Fyrretræ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:10.434935+00:00"}
+{"mid": "M3030070", "title": "Daybed 90x190 Cm Stof Lysegrå", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:11.380794+00:00"}
+{"mid": "M30320911", "title": "Gæstehåndklæder 50 Stk. Sort 30 X 30 Cm 600 100% Bomuld", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:12.278509+00:00"}
+{"mid": "M30320911", "title": "Gæstehåndklæder 50 Stk. Sort 30 X 50 Cm 600 100% Bomuld", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:12.556078+00:00"}
+{"mid": "M30320911", "title": "Gæstehåndklæder 50 Stk. Sort 50 X 100 Cm 600 100% Bomuld", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:12.815849+00:00"}
+{"mid": "M30320911", "title": "Gæstehåndklæder 25 Stk. Sort 80 X 200 Cm 600 100% Bomuld", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:13.072525+00:00"}
+{"mid": "M3032658", "title": "Liggestol Stof Skygrå", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:13.689285+00:00"}
+{"mid": "M3032728", "title": "Bænk Med Naturlig Kant 105 Cm Massivt Akacietræ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:14.019467+00:00"}
+{"mid": "M3032891", "title": "Rumdeler Paneler Polyrattan", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15256832082269", "handle": "rumdeler-paneler-polyrattan", "n_skus": 49, "dropped": 20, "at": "2026-12-06T12:24:45.531502+00:00"}
+{"mid": "M3036435", "title": "Havesofasæt 5 Dele Med Hynder Polyrattan Beige", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:48.065222+00:00"}
+{"mid": "M3036437", "title": "Havesofasæt 7 Dele Med Hynder Polyrattan Beige", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:48.356126+00:00"}
+{"mid": "M3036438", "title": "Havesofasæt 7 Dele Med Hynder Polyrattan Beige", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:48.612726+00:00"}
+{"mid": "M3036438", "title": "Havesofasæt 8 Dele Med Hynder Polyrattan Beige", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:48.848777+00:00"}
+{"mid": "M3036439", "title": "Havesofasæt 6 Dele Med Hynder Polyrattan Beige", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:49.109965+00:00"}
+{"mid": "M3036517", "title": "Havesofasæt 6 Dele Med Hynder Polyrattan Beige", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:49.417939+00:00"}
+{"mid": "M3036519", "title": "Patio Sofa Set 7-personers Blanding Af Beige Og Lys Grå", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:49.685216+00:00"}
+{"mid": "M3036519", "title": "Patio Sofa Set 6-personers Blanding Af Beige Og Lys Grå", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:49.943538+00:00"}
+{"mid": "M3038447", "title": "Lænestol Stof", "action": "SKIP", "n_skus": 2, "at": "2026-12-06T12:24:51.216246+00:00"}
+{"mid": "M3038479", "title": "Massagestol Kunstlæder", "action": "SKIP", "n_skus": 2, "at": "2026-12-06T12:24:51.734947+00:00"}
+{"mid": "M3042613", "title": "Liggestol Stof Skygrå", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:24:53.214701+00:00"}
+{"mid": "M3042959", "title": "Køkkenhjørneskab Lucca Konstrueret Træ", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15253327642973", "handle": "koekkenhjoerneskab-lucca-konstrueret-trae", "n_skus": 8, "dropped": 4, "at": "2026-12-06T12:25:01.337957+00:00"}
+{"mid": "M3042959", "title": "Køkken Væg Hjørneskab Lucca Konstrueret Træ", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15253318140253", "handle": "koekken-vaeg-hjoerneskab-lucca-konstrueret-trae", "n_skus": 7, "dropped": 3, "at": "2026-12-06T12:25:08.652062+00:00"}
+{"mid": "M3042959", "title": "Køkkenskab Lucca Konstrueret Træ", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15253316469085", "handle": "koekkenskab-lucca-konstrueret-trae", "n_skus": 6, "dropped": 3, "at": "2026-12-06T12:25:15.697154+00:00"}
+{"mid": "M30454591", "title": "Udendørs Hjørnesofa Massivt Akacietræ Naturfarvet", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:25:17.238813+00:00"}
+{"mid": "M30456021", "title": "Platform Sengestel Velourstof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15469292749149", "handle": "platform-sengestel-velourstof", "n_skus": 42, "dropped": 4, "at": "2026-12-06T12:25:36.585193+00:00"}
+{"mid": "M30456061", "title": "LED Sengegavl Med LED-lysstrimler Med Hovedgærde Blå 90 Cm Stof", "action": "CREATE", "ok": true, "product_id": "gid://shopify/Product/16745405972829", "handle": "led-sengegavl-med-led-lysstrimler-med-hovedgaerde-bla-90-cm-stof", "n_skus": 1, "dropped": 0, "at": "2026-12-06T12:25:39.295729+00:00"}
+{"mid": "M30456071", "title": "LED Sengegavl Med LED-lysstrimler Velourstof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15560689582429", "handle": "led-sengegavl-med-led-lysstrimler-velourstof", "n_skus": 5, "dropped": 1, "at": "2026-12-06T12:25:44.346723+00:00"}
+{"mid": "M30456111", "title": "LED Sengegavl Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15626122789213", "handle": "led-sengegavl-stof", "n_skus": 28, "dropped": 0, "at": "2026-12-06T12:25:57.253195+00:00"}
+{"mid": "M30476501", "title": "Havesofa Sæt 6 Stk. Sort Og Cream 55 X 55 X 37 Cm Polyrattan", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:25:57.658420+00:00"}
+{"mid": "M30476971", "title": "Ensemble De Canapé De Jardin 7 Stk. Sort Og Cream", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:25:57.912991+00:00"}
+{"mid": "M30477971", "title": "Havesofa Sæt 6 Stk. Polyrattan", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:25:58.161161+00:00"}
+{"mid": "M3048849", "title": "Adirondack-havebænk 126 Cm Massivt Akacietræ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:25:59.111420+00:00"}
+{"mid": "M3048849", "title": "Adirondack-havebænk Med Hynder 126 Cm Massivt Akacietræ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:25:59.377381+00:00"}
+{"mid": "M30490351", "title": "Vinterdyne Med Pude 450 Gsm Microfiber Hvid", "action": "MERGE", "ok": false, "errs": [{"field": ["input", "variants", "5"], "message": "The variant '40 X 60 cm' already exists.", "code": "INVALID_VARIANT"}, {"field": ["input", "variants", "6"], "message": "The variant '40 X 80 cm' already exists.", "code": "INVALID_VARIANT"}], "at": "2026-12-06T12:26:06.675723+00:00"}
+{"mid": "M30490371", "title": "2-i-1-dyne Med Pude 350+200 Gsm Mikrofiber Hvid", "action": "MERGE", "ok": false, "errs": [{"field": ["input", "variants", "5"], "message": "The variant '40 X 60 cm' already exists.", "code": "INVALID_VARIANT"}, {"field": ["input", "variants", "6"], "message": "The variant '50 X 50 cm' already exists.", "code": "INVALID_VARIANT"}], "at": "2026-12-06T12:26:15.735726+00:00"}
+{"mid": "M3049065", "title": "Markise Med Fuldkassette 4,5 X 3 M Gul Og Hvidstribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:16.002598+00:00"}
+{"mid": "M30499281", "title": "Hjørnesengramme Med Madras Vinrød 90 X 200 Cm Fløjl", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:16.520322+00:00"}
+{"mid": "M37000002031", "title": "Sengeramme Med Madras Gyldenbrun 200 X 200 Cm Stof", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:16.897531+00:00"}
+{"mid": "M37000005361", "title": "Badeværelsesspejlskab", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/16439471407453", "handle": "badevaerelsesspejlskab-1", "n_skus": 8, "dropped": 0, "at": "2026-12-06T12:26:25.514435+00:00"}
+{"mid": "M37000012161", "title": "Sommer Dyne 200 X 140 Cm 200 Gsm Microfiber Grøn Og Antracit", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:25.865202+00:00"}
+{"mid": "M37000022971", "title": "Elektrisk LED-markise Med Vindføler", "action": "SKIP", "n_skus": 2, "at": "2026-12-06T12:26:26.690075+00:00"}
+{"mid": "M37000022981", "title": "Elektrisk Solcellemarkise 3,5 X 2,5 M", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:26.958639+00:00"}
+{"mid": "M37000022981", "title": "Elektrisk Solcellemarkise 3,5 X 2,5 M Gule Og Orange Striber", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:27.200393+00:00"}
+{"mid": "M37000022981", "title": "Elektrisk Solcellemarkise 4 X 3 M Bordeaux", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:27.467946+00:00"}
+{"mid": "M37000026071", "title": "Sengestel Med Hovedgærde Røget Eg 80 X 200 Cm Konstrueret Træ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:27.801651+00:00"}
+{"mid": "M37000026071", "title": "Sengestel Med Hovedgærde Gammelt Træ 80 X 200 Cm", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:28.054925+00:00"}
+{"mid": "M37000026071", "title": "Sengestel Med Hovedgærde Grå Sonoma 80 X 200 Cm Konstrueret Træ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:28.301702+00:00"}
+{"mid": "M37000026071", "title": "Sengestel Med Hovedgærde Artisan-eg 80 X 200 Cm Konstrueret Træ", "action": "SKIP", "n_skus": 1, "at": "2026-12-06T12:26:28.563152+00:00"}
