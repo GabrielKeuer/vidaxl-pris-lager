@@ -2424,3 +2424,21 @@
 {"mid": "M3016896", "title": "Stræklagen Jerseybomuld", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15235796074845", "handle": "straeklagen-jerseybomuld", "n_skus": 70, "dropped": 0, "at": "2026-12-19T09:35:22.488133+00:00"}
 {"mid": "M3017246", "title": "Kontinentalseng Med Madras Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15251983499613", "handle": "kontinentalseng-stof-lysegra", "n_skus": 343, "dropped": 0, "at": "2026-12-19T09:37:48.141050+00:00"}
 {"mid": "M3017248", "title": "Kontinentalseng Med Madras Kunstlæder", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15252127416669", "handle": "kontinentalseng-med-madras-kunstlaeder-5", "n_skus": 49, "dropped": 0, "at": "2026-12-19T09:38:14.610701+00:00"}
+{"mid": "M298619", "title": "TV Cabinet SCHAGEN Grå 120x39x58 Cm", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:41:44.442102+00:00"}
+{"mid": "M3000243", "title": "Spisebordsstole Bøjet Træ Og Kunstlæder", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/16757131379037", "handle": "spisebordsstole-bojet-trae-og-kunstlaeder", "n_skus": 5, "dropped": 0, "at": "2026-12-20T09:41:50.345983+00:00"}
+{"mid": "M3000928", "title": "Bogreol 98x30x98 Cm Grå Sonoma-eg", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:41:50.812531+00:00"}
+{"mid": "M3001949", "title": "Sandfilterpumpe Med Timer 450 W 25 L", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:41:51.267583+00:00"}
+{"mid": "M3002107", "title": "Drejelig Kontorstol Kunstlæder Brun", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:41:51.575540+00:00"}
+{"mid": "M3002150", "title": "Drejelige Spisebordsstole Kunstlæder", "action": "SKIP", "n_skus": 2, "at": "2026-12-20T09:41:52.123659+00:00"}
+{"mid": "M3006916", "title": "TV-skabssæt 5 Dele Konstrueret Træ", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15256210997597", "handle": "tv-skabssaet-5-dele-konstrueret-trae-betongra", "n_skus": 11, "dropped": 5, "at": "2026-12-20T09:42:03.308761+00:00"}
+{"mid": "M3006916", "title": "5-delt TV-skabssæt Vægmonteret", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15256442962269", "handle": "5-delt-tv-skabssaet-vaegmonteret", "n_skus": 4, "dropped": 2, "at": "2026-12-20T09:42:08.800329+00:00"}
+{"mid": "M3007204", "title": "Markise Pulverlakeret Aluminium", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:09.221875+00:00"}
+{"mid": "M3008420", "title": "Gyngesofa Til Haven 125 Cm Stål Og Plast Sort", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:10.116399+00:00"}
+{"mid": "M3014348", "title": "Markise Med Kappe 3,5 X 2,5 M Blå Og Hvid Stribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:12.865423+00:00"}
+{"mid": "M3014348", "title": "Markise Med Kappe 3,5 X 2,5 M Gul Og Hvidstribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:13.130246+00:00"}
+{"mid": "M30143531", "title": "Kappemarkise Med Solcelle-LED", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:13.402593+00:00"}
+{"mid": "M30143541", "title": "Elektrisk Markise Med Kappe 4 X 3 M Blå Og Hvid Stribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:13.689396+00:00"}
+{"mid": "M3016891", "title": "Sengetøj Let Mikrofiberstof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15235761078621", "handle": "sengetoej-let-mikrofiberstof", "n_skus": 72, "dropped": 0, "at": "2026-12-20T09:42:43.939979+00:00"}
+{"mid": "M3016894", "title": "Dynebetræk Sæt 155 X 220 Cm + 80 X 80 Cm Bomuld White And Brown", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:44.244522+00:00"}
+{"mid": "M3016894", "title": "2 Stk. 200 X 200 Cm + 50 X 75 Cm Pink", "action": "SKIP", "n_skus": 1, "at": "2026-12-20T09:42:44.515403+00:00"}
+{"mid": "M3017247", "title": "Kontinentalseng Med Madras Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15251994149213", "handle": "kontinentalseng-stof-lysegra-1", "n_skus": 331, "dropped": 0, "at": "2026-12-20T09:44:59.258367+00:00"}
