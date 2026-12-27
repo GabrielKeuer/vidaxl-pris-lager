@@ -2461,3 +2461,26 @@
 {"mid": "M3009782", "title": "LED-lyskæde Med 300 LED'er 30 M Koldt Hvidt Lys", "action": "CREATE", "ok": true, "product_id": "gid://shopify/Product/16777378955613", "handle": "led-lyskaede-med-300-leder-30-m-koldt-hvidt-lys", "n_skus": 1, "dropped": 0, "at": "2026-12-26T10:29:55.532832+00:00"}
 {"mid": "M3009782", "title": "LED-lyskæde Med 300 LED'er", "action": "SKIP", "n_skus": 1, "at": "2026-12-26T10:29:55.758016+00:00"}
 {"mid": "M3017273", "title": "Kontinentalseng Med Madras Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15252052148573", "handle": "kontinentalseng-stof-lysegra-8", "n_skus": 453, "dropped": 0, "at": "2026-12-26T10:32:45.259845+00:00"}
+{"mid": "M2955961", "title": "Rullegardin Brun 70 X 160 Cm Bambus", "action": "CREATE", "ok": true, "product_id": "gid://shopify/Product/16778024386909", "handle": "rullegardin-brun-70-x-160-cm-bambus", "n_skus": 1, "dropped": 0, "at": "2026-12-27T10:40:09.437152+00:00"}
+{"mid": "M298619", "title": "TV Cabinet SCHAGEN Grå 120x39x58 Cm", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:10.114608+00:00"}
+{"mid": "M3000928", "title": "Bogreol 98x30x98 Cm Grå Sonoma-eg", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:10.861360+00:00"}
+{"mid": "M3001949", "title": "Sandfilterpumpe Med Timer 450 W 25 L", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:11.259430+00:00"}
+{"mid": "M3002107", "title": "Drejelig Kontorstol Kunstlæder Brun", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:11.526974+00:00"}
+{"mid": "M3002150", "title": "Drejelige Spisebordsstole Kunstlæder", "action": "SKIP", "n_skus": 2, "at": "2026-12-27T10:40:11.949172+00:00"}
+{"mid": "M3002583", "title": "Indskudsborde Sort Eg 100 X 48 X 40 Cm Konstrueret Træ", "action": "CREATE", "ok": true, "product_id": "gid://shopify/Product/16778024452445", "handle": "indskudsborde-sort-eg-100-x-48-x-40-cm-konstrueret-trae", "n_skus": 1, "dropped": 0, "at": "2026-12-27T10:40:14.525494+00:00"}
+{"mid": "M3006916", "title": "TV-skabssæt 5 Dele Konstrueret Træ", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15256210997597", "handle": "tv-skabssaet-5-dele-konstrueret-trae-betongra", "n_skus": 11, "dropped": 5, "at": "2026-12-27T10:40:24.051408+00:00"}
+{"mid": "M3006916", "title": "5-delt TV-skabssæt Vægmonteret", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15256442962269", "handle": "5-delt-tv-skabssaet-vaegmonteret", "n_skus": 4, "dropped": 2, "at": "2026-12-27T10:40:28.867705+00:00"}
+{"mid": "M3007204", "title": "Markise Pulverlakeret Aluminium", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:29.235197+00:00"}
+{"mid": "M3008420", "title": "Gyngesofa Til Haven 125 Cm Stål Og Plast Sort", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:30.105014+00:00"}
+{"mid": "M3009782", "title": "LED-lyskæde Med 300 LED'er", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:30.811700+00:00"}
+{"mid": "M3011485", "title": "Plastskab 68x39x92 Cm Plastik", "action": "CREATE", "ok": true, "product_id": "gid://shopify/Product/16778024550749", "handle": "plastskab-68x39x92-cm-plastik", "n_skus": 1, "dropped": 0, "at": "2026-12-27T10:40:33.720558+00:00"}
+{"mid": "M3014348", "title": "Markise Med Kappe 3,5 X 2,5 M Blå Og Hvid Stribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:35.588369+00:00"}
+{"mid": "M3014348", "title": "Markise Med Kappe 3,5 X 2,5 M Gul Og Hvidstribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:35.810129+00:00"}
+{"mid": "M30143531", "title": "Kappemarkise Med Solcelle-LED", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:36.041268+00:00"}
+{"mid": "M30143541", "title": "Elektrisk Markise Med Kappe 4 X 3 M Blå Og Hvid Stribet", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:36.249750+00:00"}
+{"mid": "M3016894", "title": "Dynebetræk Sæt 155 X 220 Cm + 80 X 80 Cm Bomuld White And Brown", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:38.529011+00:00"}
+{"mid": "M3016894", "title": "2 Stk. 200 X 200 Cm + 50 X 75 Cm Pink", "action": "SKIP", "n_skus": 1, "at": "2026-12-27T10:40:38.736789+00:00"}
+{"mid": "M30172611", "title": "Box Spring Seng Med Madras Med Hovedgærde Stof", "action": "SKIP", "n_skus": 3, "at": "2026-12-27T10:40:40.202933+00:00"}
+{"mid": "M30172731", "title": "Box Spring Seng Med Hovedgærde Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15471311716701", "handle": "boksmadras-med-madras-og-baenk-taupe-100x200-cm-stof", "n_skus": 28, "dropped": 0, "at": "2026-12-27T10:40:52.038324+00:00"}
+{"mid": "M3017274", "title": "Kontinentalseng Med Madras Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15252055687517", "handle": "kontinentalseng-stof-lysegra-9", "n_skus": 380, "dropped": 0, "at": "2026-12-27T10:43:04.176149+00:00"}
+{"mid": "M3017275", "title": "Kontinentalseng Med Madras Kunstlæder", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15252347978077", "handle": "kontinentalseng-med-madras-kunstlaeder-gra-6", "n_skus": 72, "dropped": 0, "at": "2026-12-27T10:43:35.204520+00:00"}
