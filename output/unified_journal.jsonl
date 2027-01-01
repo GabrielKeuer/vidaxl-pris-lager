@@ -2517,3 +2517,5 @@
 {"mid": "M3036437", "title": "Havesofasæt 7 Dele Med Hynder Polyrattan Beige", "action": "SKIP", "n_skus": 1, "at": "2026-12-31T11:30:51.324256+00:00"}
 {"mid": "M3036519", "title": "Patio Sofa Set 7-personers Blanding Af Beige Og Lys Grå", "action": "SKIP", "n_skus": 1, "at": "2026-12-31T11:30:51.562079+00:00"}
 {"mid": "M3036519", "title": "Patio Sofa Set 6-personers Blanding Af Beige Og Lys Grå", "action": "SKIP", "n_skus": 1, "at": "2026-12-31T11:30:51.782315+00:00"}
+{"mid": "M3038739", "title": "Kontinentalseng Med Madras Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15252621951325", "handle": "kontinentalseng-med-madras-stof-bla-14", "n_skus": 240, "dropped": 0, "at": "2027-01-01T11:41:17.120738+00:00"}
+{"mid": "M3038748", "title": "Kontinentalseng Med Madras Stof", "action": "MERGE", "ok": true, "product_id": "gid://shopify/Product/15252634272093", "handle": "kontinentalseng-stof-lysegra-14", "n_skus": 224, "dropped": 0, "at": "2027-01-01T11:43:02.153863+00:00"}
